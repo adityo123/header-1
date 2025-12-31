@@ -1,0 +1,84 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar{
+    background-color: #fed610;
+font-family: calibri;
+padding-right: 15px;
+padding-left: 15px;
+
+}
+.navdiv{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.logo a{ 
+    color: #fff;
+    font-size: 35px;
+    font-weight: 600;
+}
+.aliment li {
+    display: inline-block;
+    list-style: none;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+
+}
+.aliment li a{
+    color: #e61f2d;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 20px;
+
+
+
+}
+.button{
+    background-color: #262424;
+    color: #ffffff;
+    margin-left: 10px;
+    border-radius: 10px;
+    padding: 5px;
+    width: 60px;
+    
+}
+.button a{color: #fff;
+    font-weight: bold;
+    font-size: 15px;
+    
+    
+
+}   
+
+.button-2{
+    background-color: #0f0f0f;
+    color: #ffffff;
+    margin-left: 10px;
+    border-radius: 10px;
+    padding: 5px;
+    width: 60px;
+    margin-left: 10px;      
+border-radius: 10px;
+padding: 5px;
+width: 60px;
+
+    
+    
+}
+.button-2 a{
+    font-weight: bold;
+    font-size: 15px;
+    color: #fff;
+    
+}
+.all-button{
+    display: flex;
+
+}
